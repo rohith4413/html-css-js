@@ -1,0 +1,17 @@
+.naveen {
+  color: red;
+  boarder-style: solid;
+  boarder-width: 5px;
+  boarder-color: yellow;
+
+  border: 5px solid yellow;
+  width: 60%;
+
+  text-align: center;
+  text-align: left;
+  text-align: right;
+  text-align: justify;
+
+  padding: 20px;
+  margin: 100px;
+}

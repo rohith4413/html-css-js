@@ -1,0 +1,12 @@
+h1 {
+    color: #0000ff;
+
+}
+
+.box {
+    border: 5px solid rgb(140, 63, 63);
+
+    width: 200px;
+    height: 200px;
+
+}

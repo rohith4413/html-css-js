@@ -1,0 +1,10 @@
+.Navbar{
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.heading{
+    color: blue;
+    text-align: center;
+}
